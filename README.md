@@ -20,6 +20,13 @@ Right-click a domain → **Hide / Show**. Masking is cosmetic (`northstar.exampl
 
 _Screenshot uses fictional data. This is a sender, not an inbox._
 
+## Who can I email?
+
+- **Workers Free** lets you send only to destination addresses verified in your Cloudflare account. To verify an address, add it under **Email Routing → Destination Addresses**, then open that inbox and click the verification link. [Destination address setup](https://developers.cloudflare.com/email-service/configuration/destination-addresses/)
+- **Workers Paid** lets you send transactional email to other recipients without verifying their addresses first. The subscription starts at **US$5 per account per month**, and you must enable **Email Sending** for the domain you send from. [Workers pricing](https://developers.cloudflare.com/workers/platform/pricing/) · [Sending domain setup](https://developers.cloudflare.com/email-service/get-started/send-emails/)
+
+The paid plan includes 3,000 emails per month, then charges US$0.35 per additional 1,000. Messages to verified destination addresses are free on both plans and use none of that allowance, even when the sending domain has only Email Routing enabled. [Email Service pricing](https://developers.cloudflare.com/email-service/platform/pricing/)
+
 ## 🚀 Run locally
 
 Requires **Node.js 22.13+** and npm.
